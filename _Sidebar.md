@@ -1,3 +1,3 @@
-Overview
+GenQuery Overview
 About
 Install
